@@ -1,0 +1,14 @@
+# data files
+data/
+output/
+index/
+
+# executable files
+*.exe
+
+# results
+results/
+
+# IDE
+.vscode/
+__pycache__/
